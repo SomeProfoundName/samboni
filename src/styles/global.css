@@ -43,3 +43,23 @@ h1{
     font-style: italic;
     font-weight: 900;
 }
+
+h2{
+    font-family: Fraunces;
+    font-weight: 300;
+}
+
+p{
+  font-family: Fraunces;
+}
+
+@utility container {
+  width: 100%;
+  margin-inline: auto;
+  padding: 0 1rem;
+}
+
+
+@utility title {
+  font-size: 2rem;
+}
